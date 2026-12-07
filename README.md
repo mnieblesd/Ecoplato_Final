@@ -1,2 +1,9 @@
-# Ecoplato_Final
-En este repositorio estara el trabajo final del proyecto de grado, donde se tendrá un prototipo de la aplicación final con sus respectivos usos de botones.
+# EcoPlato - Prototipo Funcional
+
+Aplicación móvil desarrollada en Python con **Flet** para gestionar el los alimentos en casa y así reducir el despercidio alimenticio a traves de alarmas antes de la fecha de vencimiento
+
+## Cómo ejecutar el prototipo
+
+1. Copia este repositorio o descárgalo en ZIP.
+2. Abre la carpeta en la terminal e instala la librería necesaria:
+   pip install -r requirements.txt
